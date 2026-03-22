@@ -1,0 +1,12 @@
+dataset: mnist
+epochs: 100
+batch_size: 64
+learning_rate: 0.0002
+image_size: 32
+timesteps: 1000
+base_channels: 64
+channel_mults: [1, 2, 4]
+time_dim: 256
+ema_decay: 0.9999
+sample_every: 10
+save_every: 25
